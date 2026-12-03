@@ -27,14 +27,16 @@ A mix of things: educational repos for beginners, personal tools, and academic p
 
 ## Interests ⭐
 
-My main interest is **software security** — understanding how systems fail and building things that don't. That's where my development background and my current studies in cybersecurity overlap.
+My main interest is software security — understanding how systems fail and building things that don't. That's where my development background and my current studies in cybersecurity overlap.
 
 More specifically:
-- Defensive security: SOC operations, threat detection, incident response 🛡️
-- Security automation with Python and Bash 🐍
-- Mobile application security (iOS / OWASP Mobile) 📱
-- API development and backend security with Java / Spring 📨
-- Data analysis with Python 📊
+
+· Defensive security: SOC operations, threat detection and incident response 🛡️
+· Cloud security engineering (Azure) ☁️
+· Backend development with Java / Spring Boot and Spring Framework — the stack I know best and enjoy the most 📨
+· Desktop application development with JavaFX 🖥️
+· Generic backend work with Go and Rust — I pick up languages when a project calls for it rather than sticking to one
+· Python for security automation and small utility scripts — things that solve a specific annoyance and disappear 🐍
 
 <br>
 
