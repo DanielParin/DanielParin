@@ -15,7 +15,7 @@ Software developer with professional experience building enterprise applications
 
 I work at **Minsait** (Indra group) developing iOS applications and maintaining Java Backend for the Andalusian Health System. I enjoy working on personal projects that solve real problems, and I tend to build things I actually need or find interesting rather than following trends.
 
-My background is in Java and Swift, but I'm comfortable across the stack. Outside of work, I'm pursuing a **degree in Cybersecurity Engineering at UNIR** — a natural step for someone who has spent years thinking about how software breaks.
+My background is in Java, Spring and Swift, but I'm comfortable across the stack. Outside of work, I'm pursuing a **degree in Cybersecurity Engineering at UNIR** — a natural step for someone who has spent years thinking about how software breaks.
 
 ## What can you find in my repositories ⁉️
 
@@ -32,10 +32,15 @@ My main interest is software security — understanding how systems fail and bui
 More specifically:
 
 · Defensive security: SOC operations, threat detection and incident response 🛡️
+
 · Cloud security engineering (Azure) ☁️
+
 · Backend development with Java / Spring Boot and Spring Framework — the stack I know best and enjoy the most 📨
+
 · Desktop application development with JavaFX 🖥️
+
 · Generic backend work with Go and Rust — I pick up languages when a project calls for it rather than sticking to one
+
 · Python for security automation and small utility scripts — things that solve a specific annoyance and disappear 🐍
 
 <br>
