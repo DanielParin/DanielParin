@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://github.com/DanielParin">
-  <img src="./Images/BannerGithub.jpg" />
+  <img src="./Images/BannerGithub.png" />
   </a>
  </div>
 <br><br>
