@@ -11,14 +11,15 @@
 </div>
 
 ## About Me 🌐
-Currently, I am a FullStack Developer for MINSAIT.
+Software developer with professional experience building enterprise applications, currently specialising in **cybersecurity**.
 
-I  enjoy working on educational and personal projects that, although they may not be large, help solve small tasks. Generally, I work
- with technologies that can be used in Linux operating systems, which is what I work with and would like to be involved in.
+I work at **Minsait** (Indra group) developing iOS applications and maintaining Java Backend for the Andalusian Health System. I enjoy working on personal projects that solve real problems, and I tend to build things I actually need or find interesting rather than following trends.
+
+My background is in Java and Swift, but I'm comfortable across the stack. Outside of work, I'm pursuing a **degree in Cybersecurity Engineering at UNIR** — a natural step for someone who has spent years thinking about how software breaks.
 
 ## What can you find in my repositories ⁉️
 
-Mainly, you can find educational repositories dedicated to beginners in programming, but you will also see academic and personal projects.
+A mix of things: educational repos for beginners, personal tools, and academic projects. Most of it runs on Linux, which is what I use and enjoy working with.
 
 <br>
 
@@ -26,27 +27,32 @@ Mainly, you can find educational repositories dedicated to beginners in programm
 
 ## Interests ⭐
 
-My main interest is software development in Java, as I believe it is the language in which I have the most experience,
- regardless of the type of software.
+My main interest is **software security** — understanding how systems fail and building things that don't. That's where my development background and my current studies in cybersecurity overlap.
 
-Other more specific interests include:
-
-- API development with Go. 📨
-- Data analysis with Python. 📊
-- Desktop application development with JavaFX. 🖥️
+More specifically:
+- Defensive security: SOC operations, threat detection, incident response 🛡️
+- Security automation with Python and Bash 🐍
+- Mobile application security (iOS / OWASP Mobile) 📱
+- API development and backend security with Java / Spring 📨
+- Data analysis with Python 📊
 
 <br>
 
-All of this is subject to change at any time as I enjoy exploring or studying new technologies.
+## 🎓 Currently studying
+
+| | |
+|--|--|
+| **Grado en Ingeniería en Ciberseguridad** | UNIR — in progress |
+| **Master en Ciberseguridad en Redes + IA** | Tajamar — starting 2027 |
 
 <br>
 
 ## Operating systems 💽
 
-I currently use EndeavourOS, which is a distribution based on Arch Linux; however, I also use Windows. I prefer using Linux over Windows 
-because I feel more comfortable with it, as I can customize it more, and every day I get more used to using commands rather than the graphical interface. 
-I hope to continue improving my Linux skills without neglecting Windows
-<br>
+I currently use EndeavourOS (Arch-based) as my main OS. I prefer Linux because I can customise it completely and I'm increasingly comfortable working entirely in the terminal — which also happens to be useful for security work.
+
+I also use Windows regularly and try to stay familiar with both environments.
+
 <br>
 
 <div align="center">
@@ -86,11 +92,4 @@ I hope to continue improving my Linux skills without neglecting Windows
 
 <p align="center">
 <img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs?username=DanielParin&show_icons=true&theme=dracula&title_color=ff8000&text_color=ffffff&bg_color=6a6a6a&locale=en&layout=compact&hide_border=true" alt="#DanielParin" />
-
-<br>
-<br>
-<br>
-
-
-
-
+</p>
