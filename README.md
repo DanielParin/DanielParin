@@ -63,7 +63,7 @@ I also use Windows regularly and try to stay familiar with both environments.
 <br>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=danielparin&theme=vue-dark&show_icons=true" alt="Daniel Paz's GitHub stats" />
+  <img src="./profile/stats.svg" alt="Daniel Paz's GitHub stats" />
 </div>
 <br>
 
@@ -98,5 +98,5 @@ I also use Windows regularly and try to stay familiar with both environments.
 <br>
 
 <p align="center">
-<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs?username=DanielParin&show_icons=true&theme=dracula&title_color=ff8000&text_color=ffffff&bg_color=6a6a6a&locale=en&layout=compact&hide_border=true" alt="#DanielParin" />
+  <img width="40%" src="./profile/top-langs.svg" alt="Top languages" />
 </p>
